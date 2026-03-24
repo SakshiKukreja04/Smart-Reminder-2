@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SmartReminderApp" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Orange and Yellow Palette for Roll 52 -->
+        <item name="colorPrimary">@color/orange_primary</item>
+        <item name="colorPrimaryDark">@color/orange_dark</item>
+        <item name="colorAccent">@color/yellow_accent</item>
+    </style>
+</resources>
